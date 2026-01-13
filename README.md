@@ -1,5 +1,5 @@
 # 🚀 Hi, my name is Andrea, i'm also known as **effx_**  
-I'm an 18 years old *IT System Expert*
+I'm a 19 years old Student and *IT System Engineer*
 
 ---
 
