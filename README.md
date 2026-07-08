@@ -1,9 +1,9 @@
 Andrea — effx_
-IT System Engineer · Turin, Italy
+IT Network Engineer · Turin, Italy
 
 ---
 
-Started poking at IT at 7. By 12 it was already a career path. Minecraft taught me more about networking and ops than most textbooks did. Today I work at *Smart Energy Italia* as the resident IT Guy — managing infrastructure, integrations, and everything in between.
+Started poking at IT at 7. By 12 it was already a career path. Minecraft taught me more about networking and ops than most textbooks did. Today I work at *Smart Energy Italia* as the IT Guy — managing infrastructure, integrations, and everything in between.
 
 ---
 
@@ -25,11 +25,14 @@ Cyber Security · VoIP / Telephony · System Administration · Backend Developme
 ### 🗂️ HelpDesk - Ticketing Solution
 > Internal ticketing system built for real-world use. Designed for small-to-medium organizations that need something lightweight and actually maintainable.
 
-### 🤖 My Dystopian Robot Girlfriend - Fan Site
-> Unofficial fan site for the visual novel *Factorial Omega: My Dystopian Robot Girlfriend*, currently in beta. Includes Live2D character integration and a finetuned LLM.
+### 🤖 Jun OS - Fan Site
+> Unofficial webapp for the visual novel *Factorial Omega: My Dystopian Robot Girlfriend*, currently in beta. Includes Live2D character integration and a finetuned LLM.
+
+### 🤖 MDRGAI dialogue - Game Mod
+> Unofficial mod for the visual novel *Factorial Omega: My Dystopian Robot Girlfriend*, integration of LLM into the game, ability to connect to JunOS webapp.
 
 ### 🎮 The Helpdesk Experience
-> Godot 4 game simulating the daily life of an IT support technician. Features a ticket system, consequence engine, and Italian/English localization.
+> Godot 4 game simulating the daily life of an IT support technician. Features a ticket system, consequence engine, and localization.
 
 ---
 
