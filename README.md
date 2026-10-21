@@ -64,9 +64,9 @@ Cyber Security · VoIP / Telephony · System Administration · Backend · Local 
 
 ---
 
-## Projects
+## Current Projects
 
-### Jun OS `v0.1.0-alpha-ca`
+### Jun OS `v1.0.4-beeeta`
 > A fully local AI companion for the visual novel *My Dystopian Robot Girlfriend* by Factorial Omega. Live2D character driven by a fine-tuned model, streaming TTS that speaks while the model is still writing, RAG over the game's lore, persistent memory and tool calling. Runs as a Docker stack (Ollama · Kokoro TTS · nginx · PHP), with an Android port doing on-device inference.
 >
 > [Repository](https://github.com/efficiencyx/JunOS)
@@ -81,11 +81,6 @@ Cyber Security · VoIP / Telephony · System Administration · Backend · Local 
 >
 > [Repository](https://github.com/efficiencyx/MdrgAiDialog)
 
-### ShieldFix
-> Lightweight Spigot plugin for controlling the shield blocking delay: global defaults, per-player overrides by UUID, configurable limits, and optional PlaceholderAPI support. Tested on Minecraft 1.12 – 1.20.
->
-> [SpigotMC](https://www.spigotmc.org/resources/must-have-shield-delay-remover-shield-fix.113522/) · [Repository](https://github.com/efficiencyx/ShieldFix)
-
 ### HelpDesk `private`
 > Ticketing system built for real-world use. Designed for small-to-medium organizations that need something lightweight and actually maintainable.
 
@@ -98,9 +93,8 @@ Cyber Security · VoIP / Telephony · System Administration · Backend · Local 
 
 The place where things get tested before they get trusted.
 
-- **Virtualization & network:** Proxmox, pfSense, Docker
-- **Workstation:** CachyOS, RTX 3060 12 GB for local inference and fine-tuning
-- **Services:** Frigate NVR, Pangolin / Traefik reverse proxy, NUT for UPS-aware shutdowns
+- **Virtualization:** Proxmox, Docker
+- **Workstation:** CachyOS, RTX 3060 12 GB for local inference and small scale fine-tuning. for bigger models A100 or 6000 Blackwell are used.
 
 ---
 
